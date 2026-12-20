@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/yangguang155/makefun-x-dog-texts/rank.svg)](https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7)
 [![reward](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/yangguang155/makefun-x-dog-texts/reward.svg)](https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7)
 
-The funniest text your dog would send you: used as dating-profile bait, insulted as a toddler, avenged with exactly 6 fries.
+The funniest text your dog would send you: used as dating-profile bait, insulted as a toddler, avenged with exactly 6 fries and a table-manners verdict.
 
 > 'He's basically a toddler,' you told Emma, after using my photo to get the date. I ate her 6 fries. She says I have better table manners.
 

@@ -4,7 +4,7 @@ The dog was used as dating-profile bait, then insulted as "basically a
 toddler" in front of Emma -- so it ate her 6 fries and won her verdict
 on table manners. Dialogue first puts the insult in the owner's own
 words, the exact fry count is the concrete dog concern, and the final
-beat reverses who embarrassed whom. That is why it won the blind round
+beat reverses who embarrassed whom at the table. That is why it won the blind round
 10/10 (as the original premise) and the mutation round 8/8 against
 decoys.
 """
