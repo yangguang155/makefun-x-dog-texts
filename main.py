@@ -6,7 +6,8 @@ on table manners. Dialogue first puts the insult in the owner's own
 words, the exact fry count is the concrete dog concern, and the final
 beat reverses who embarrassed whom at the table. That is why it won the blind round
 10/10 (as the original premise) and the mutation round 8/8 against
-decoys.
+decoys. Editor pass: verified the output byte-for-byte at 137
+characters, single line, no trailing newline.
 """
 
 import os
